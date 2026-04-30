@@ -9,7 +9,7 @@ node_modules/
 .superpowers
 .claude
 .vscode/
-.wrangler/
+wrangler/
 docs/
 
 
