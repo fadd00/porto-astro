@@ -68,24 +68,22 @@ const projects = [
 ];
 ---
 
-<section id="projects" class="py-20 bg-gray-900">
+<section id="projects" class="py-24 bg-gray-900">
     <div class="container mx-auto px-4">
         <div class="max-w-6xl mx-auto">
-            <h2
-                class="text-3xl md:text-4xl font-bold text-center mb-12 text-white"
-            >
-                My <span class="text-rose-400">Projects</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-white">
+                My <span class="text-amber-400">Projects</span>
             </h2>
 
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {
                     projects.map((project) => (
-                        <div class="bg-gray-800 rounded-lg overflow-hidden border border-gray-700 hover:border-rose-400/50 transition-all duration-300 hover:transform hover:scale-105">
+                        <div class="bg-gray-700/50 backdrop-blur-sm rounded-lg overflow-hidden border border-gray-700 hover:border-amber-400/50 transition-all duration-300">
                             <div class="p-6">
                                 <div class="text-4xl mb-4 text-center">
                                     {project.image}
                                 </div>
-                                <h3 class="text-xl font-semibold text-rose-400 mb-3">
+                                <h3 class="text-xl font-semibold text-amber-400 mb-3">
                                     {project.title}
                                 </h3>
                                 <p class="text-gray-200 mb-4 leading-relaxed">
@@ -94,7 +92,7 @@ const projects = [
 
                                 <div class="flex flex-wrap gap-2 mb-6">
                                     {project.technologies.map((tech) => (
-                                        <span class="px-2 py-1 bg-rose-400/10 text-rose-400 rounded text-sm border border-rose-400/20">
+                                        <span class="px-2 py-1 bg-amber-900/20 text-amber-400 rounded text-sm border border-amber-400/20">
                                             {tech}
                                         </span>
                                     ))}
@@ -105,7 +103,7 @@ const projects = [
                                         href={project.liveUrl}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        class="flex-1 bg-rose-600 hover:bg-rose-700 text-white px-4 py-2 rounded-lg transition-colors text-center text-sm font-medium"
+                                        class="flex-1 bg-amber-600 hover:bg-amber-700 text-white px-4 py-2 rounded-lg transition-colors text-center text-sm font-medium"
                                     >
                                         Live Demo
                                     </a>
@@ -113,7 +111,7 @@ const projects = [
                                         href={project.githubUrl}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        class="flex-1 border border-rose-400 text-rose-400 hover:bg-rose-400 hover:text-gray-900 px-4 py-2 rounded-lg transition-colors text-center text-sm font-medium"
+                                        class="flex-1 border border-amber-400 text-amber-400 hover:bg-amber-400 hover:text-gray-900 px-4 py-2 rounded-lg transition-colors text-center text-sm font-medium"
                                     >
                                         GitHub
                                     </a>
@@ -129,7 +127,7 @@ const projects = [
                     href="https://github.com/fadd00"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="inline-flex items-center gap-2 bg-rose-600 hover:bg-rose-700 text-white px-6 py-3 rounded-lg transition-colors font-medium"
+                    class="inline-flex items-center gap-2 bg-amber-600 hover:bg-amber-700 text-white px-6 py-3 rounded-lg transition-colors font-medium"
                 >
                     <span>🐙</span>
                     View More Projects on GitHub
