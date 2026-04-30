@@ -1,110 +1,56 @@
 ---
 // Static Astro component - About section
 const skills = [
-    "React",
-    "Next.js",
-    "TypeScript",
-    "Node.js",
-    "Tailwind CSS",
-    "SQL",
-    "MySQL",
-    "PHP",
-    "Laravel",
-    "Firebase",
-    "Godot",
-    "C",
-    "C#",
-    "Bun",
-    "ElysiaJS",
-    "Turso",
+    "React", "Next.js", "TypeScript", "Node.js",
+    "Tailwind CSS", "SQL", "MySQL", "PHP",
+    "Laravel", "Firebase", "Godot", "C",
+    "C#", "Bun", "ElysiaJS", "Turso",
 ];
 ---
 
-<section id="about" class="py-20 bg-gray-900">
+<section id="about" class="py-24 bg-gray-800">
     <div class="container mx-auto px-4">
-        <div class="max-w-4xl mx-auto">
-            <h2
-                class="text-3xl md:text-4xl font-bold text-center mb-12 text-white"
-            >
-                My <span class="text-rose-400">Story</span>
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-white">
+                My <span class="text-amber-400">Story</span>
             </h2>
 
-            <div class="text-center max-w-4xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <!-- Left: Bio -->
                 <div class="space-y-6">
-                    <p class="text-gray-300 text-lg md:text-xl leading-relaxed">
+                    <p class="text-gray-300 text-lg leading-relaxed">
                         Hello! I am a passionate and dedicated Full-Stack Developer with a strong focus on building scalable, efficient, and user-centric web applications. I thrive on turning complex problems into elegant digital solutions, leveraging modern frameworks and best practices to ensure high-quality software delivery.
                     </p>
-
-                    <p class="text-gray-300 text-lg md:text-xl leading-relaxed">
+                    <p class="text-gray-300 text-lg leading-relaxed">
                         Continuous learning is at the core of my professional journey. Whether it involves exploring emerging technologies, optimizing backend architectures, or refining user interfaces, I am deeply committed to growing my skill set. When I am not writing code, I enjoy staying updated with industry trends, continuously seeking ways to deliver more value through technology.
                     </p>
                 </div>
-            </div>
 
-            <div class="mt-16">
-                <h3 class="text-2xl font-bold text-center mb-8 text-white">
-                    The Current <span class="text-rose-400">Stack We Use</span>
-                </h3>
-                <div
-                    class="bg-gray-800 p-6 rounded-lg border border-gray-700 text-center"
-                >
-                    <p class="text-gray-300 leading-relaxed">
-                        This portfolio is built using modern and powerful technologies to ensure it is blazing fast and reliable. Here is the current stack we use:
-                    </p>
-                    <ul
-                        class="mt-4 space-y-2 text-gray-400 list-none text-left max-w-md mx-auto"
-                    >
-                        <li>
-                            <span class="text-rose-400 font-semibold"
-                                >Framework:</span
-                            > Powered by <span class="font-medium text-white"
-                                >Astro & React</span
-                            >, blending SSG performance with interactive islands.
-                        </li>
-                        <li>
-                            <span class="text-rose-400 font-semibold"
-                                >Styling:</span
-                            > Painted with <span class="font-medium text-white"
-                                >Tailwind CSS</span
-                            >, keeping the UI slick and developer experience fast.
-                        </li>
-                        <li>
-                            <span class="text-rose-400 font-semibold"
-                                >Language:</span
-                            > Written in <span class="font-medium text-white"
-                                >TypeScript</span
-                            >, for type safety and rock-solid autocomplete.
-                        </li>
-                        <li>
-                            <span class="text-rose-400 font-semibold"
-                                >Database:</span
-                            > Connected to <span class="font-medium text-white"
-                                >Turso (libSQL)</span
-                            >, managing the live guestbook seamlessly.
-                        </li>
-                        <li>
-                            <span class="text-rose-400 font-semibold"
-                                >Mailing Service:</span
-                            > Hooked up with <span class="font-medium text-white"
-                                >Resend</span
-                            >, handling messages directly from the contact form.
-                        </li>
-                    </ul>
-                </div>
-            </div>
+                <!-- Right: Stack info + Skills -->
+                <div class="space-y-8">
+                    <!-- Stack info card -->
+                    <div class="bg-gray-700/50 backdrop-blur-sm p-6 rounded-lg border border-gray-700">
+                        <h3 class="text-lg font-semibold text-amber-400 mb-4">The Current Stack</h3>
+                        <ul class="space-y-3 text-gray-400">
+                            <li><span class="text-amber-400 font-semibold">Framework:</span> Powered by <span class="font-medium text-white">Astro & React</span></li>
+                            <li><span class="text-amber-400 font-semibold">Styling:</span> Painted with <span class="font-medium text-white">Tailwind CSS</span></li>
+                            <li><span class="text-amber-400 font-semibold">Language:</span> Written in <span class="font-medium text-white">TypeScript</span></li>
+                            <li><span class="text-amber-400 font-semibold">Database:</span> Connected to <span class="font-medium text-white">Turso (libSQL)</span></li>
+                            <li><span class="text-amber-400 font-semibold">Mailing:</span> Hooked up with <span class="font-medium text-white">Resend</span></li>
+                        </ul>
+                    </div>
 
-            <div class="mt-16">
-                <h3 class="text-2xl font-bold text-center mb-8 text-white">
-                    My <span class="text-rose-400">Skill Tree</span>
-                </h3>
-                <div class="flex flex-wrap gap-3 justify-center">
-                    {
-                        skills.map((skill) => (
-                            <span class="px-3 py-1 bg-rose-400/10 text-rose-400 rounded-full text-sm border border-rose-400/20">
-                                {skill}
-                            </span>
-                        ))
-                    }
+                    <!-- Skill tags -->
+                    <div>
+                        <h3 class="text-lg font-semibold text-amber-400 mb-4">My Skill Tree</h3>
+                        <div class="flex flex-wrap gap-2">
+                            {skills.map((skill) => (
+                                <span class="px-3 py-1 bg-amber-900/20 text-amber-400 rounded-full text-sm border border-amber-400/20 font-mono">
+                                    {skill}
+                                </span>
+                            ))}
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
