@@ -40,7 +40,7 @@ export default function ContactForm() {
                     required
                     value={name}
                     onChange={(e) => setName(e.target.value)}
-                    className="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 text-gray-200 focus:outline-none focus:border-rose-400 focus:ring-1 focus:ring-rose-400"
+                    className="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 text-gray-200 focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400"
                 />
             </div>
             <div>
@@ -51,7 +51,7 @@ export default function ContactForm() {
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    className="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 text-gray-200 focus:outline-none focus:border-rose-400 focus:ring-1 focus:ring-rose-400"
+                    className="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 text-gray-200 focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400"
                 />
             </div>
             <div>
@@ -62,13 +62,13 @@ export default function ContactForm() {
                     rows={4}
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
-                    className="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 text-gray-200 focus:outline-none focus:border-rose-400 focus:ring-1 focus:ring-rose-400"
+                    className="w-full bg-gray-700 border border-gray-600 rounded-lg px-4 py-3 text-gray-200 focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400"
                 ></textarea>
             </div>
             <button
                 type="submit"
                 disabled={status === 'submitting'}
-                className="w-full bg-rose-600 hover:bg-rose-700 text-white font-medium py-3 px-6 rounded-lg transition-colors disabled:opacity-50"
+                className="w-full bg-amber-600 hover:bg-amber-700 text-white font-medium py-3 px-6 rounded-lg transition-colors disabled:opacity-50"
             >
                 {status === 'submitting' ? 'Sending...' : 'Send Message'}
             </button>
