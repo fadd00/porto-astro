@@ -1,26 +1,36 @@
 ---
-import Layout from "../layouts/Layout.astro";
-import Header from "../components/Header";
-import Hero from "../components/Hero.astro";
-import About from "../components/About.astro";
-import Experience from "../components/Experience.astro";
-import Projects from "../components/Projects.astro";
-import Guestbook from "../components/Guestbook";
-import Contact from "../components/Contact.astro";
-import Footer from "../components/Footer.astro";
-import VisitorCounter from "../components/VisitorCounter";
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import App from "../components/App";
+
+const projects = await getCollection("projects");
+const work = await getCollection("work");
+
+const projectData = projects.map((p) => ({
+  title: p.data.title,
+  description: p.data.description,
+  image: p.data.image,
+  tags: p.data.tags,
+  github: p.data.github,
+  live: p.data.live,
+  size: p.data.size,
+  featured: p.data.featured,
+  order: p.data.order,
+}));
+
+const workData = work.map((w) => ({
+  title: w.data.title,
+  company: w.data.company,
+  period: w.data.period,
+  description: w.data.description,
+  logo: w.data.logo,
+  initials: w.data.initials,
+  accentColor: w.data.accentColor,
+  current: Boolean(w.data.current),
+  order: w.data.order,
+}));
 ---
 
-<Layout>
-	<Header client:load />
-	<main>
-		<Hero />
-		<About />
-		<Experience />
-		<Projects />
-		<Guestbook client:load />
-		<Contact />
-	</main>
-	<Footer />
-	<VisitorCounter client:load />
-</Layout>
+<BaseLayout title="Portfolio">
+  <App projects={projectData} work={workData} client:load />
+</BaseLayout>
